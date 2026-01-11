@@ -1,0 +1,14 @@
+/Users/apple/development/c#_dev/MyATMApp/bin/Debug/net10.0/MyATMApp
+/Users/apple/development/c#_dev/MyATMApp/bin/Debug/net10.0/MyATMApp.deps.json
+/Users/apple/development/c#_dev/MyATMApp/bin/Debug/net10.0/MyATMApp.runtimeconfig.json
+/Users/apple/development/c#_dev/MyATMApp/bin/Debug/net10.0/MyATMApp.dll
+/Users/apple/development/c#_dev/MyATMApp/bin/Debug/net10.0/MyATMApp.pdb
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.AssemblyInfoInputs.cache
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.AssemblyInfo.cs
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.csproj.CoreCompileInputs.cache
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.dll
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/refint/MyATMApp.dll
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.pdb
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/MyATMApp.genruntimeconfig.cache
+/Users/apple/development/c#_dev/MyATMApp/obj/Debug/net10.0/ref/MyATMApp.dll
